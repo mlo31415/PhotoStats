@@ -23,7 +23,7 @@ import matplotlib.ticker as mticker
 
 # ── Config / persistence ────────────────────────────────────────────────────
 
-STATE_FILE = Path(".") / "PhotosStats State.json"
+STATE_FILE = Path(".") / "PhotosStats state.json"
 
 # The url, username and password live in Piwigo Credentials.json, the same file
 # and the same reader the other Piwigo programs use, rather than in the params

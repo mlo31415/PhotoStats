@@ -18,7 +18,7 @@ dist/
 .idea/
 
 # Runtime / per-user state
-PhotosStats State.json
+PhotosStats state.json
 
 # Generated reports
 PhotosStats*.csv
